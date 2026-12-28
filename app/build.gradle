@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' version '8.6.1' }
+android {
+ namespace 'com.gamestudiox.editor'
+ compileSdk 35
+ defaultConfig { applicationId 'com.gamestudiox.editor'; minSdk 23; targetSdk 34; versionCode 1; versionName '0.1.0' }
+}
